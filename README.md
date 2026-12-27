@@ -56,8 +56,8 @@ Explorando nuevas herramientas y desarrollando proyectos que complementen mi for
 
 ### CONTACTO
 
-[LinkedIn](https://www.linkedin.com/in/jesuscontrerasdiaz/) · [GitHub](TU_ENLACE_DE_GITHUB)
+[LinkedIn](https://www.linkedin.com/in/jesuscontrerasdiaz/) · [GitHub](https://github.com/Robert-Contreras23/Robert-Contreras-Portafolio.git)
 
 <sub>PORTAFOLIO PROFESIONAL · INGENIERÍA INDUSTRIAL · 2026</sub>
 
-📫 **Contacto:** [Agrega aquí tu enlace de LinkedIn](https://www.linkedin.com/)
+📫 **Contacto:** [LinkedIn](https://www.linkedin.com/in/jesuscontrerasdiaz/)
