@@ -30,18 +30,13 @@ Este espacio reúne proyectos personales y aplicaciones prácticas de los conoci
 
 ### PROYECTOS
 
-**01 — Sistema Automatizado de Control de Gastos Personales**
+### 01 — Sistema Automatizado de Control de Gastos Personales
 
-*Automatización · Análisis de Datos · Control Presupuestario*
+Sistema desarrollado para registrar, organizar y analizar gastos personales mediante la integración de herramientas de Microsoft.
 
-Sistema desarrollado para registrar, organizar y analizar gastos personales, facilitando el seguimiento del presupuesto y la visualización de indicadores.
+**Herramientas:** Excel · Power Automate · Microsoft Forms · Power BI.
 
-- Registro de gastos mediante Microsoft Forms.
-- Organización y almacenamiento de información en Excel.
-- Automatización del registro y alertas presupuestarias con Power Automate.
-- Dashboard interactivo para analizar gastos en Power BI.
-
-`Excel` `Power Automate` `Forms` `Power BI`
+[Ver proyecto y documentación →](https://github.com/Robert-Contreras23/Control-Gastos-Personales-Automatizado)
 
 ---
 
